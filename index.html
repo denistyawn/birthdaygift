@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hadiah Ulang Tahun</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="tag">🎉 Untuk Kamu yang Paling Spesial</p>
+      <h1>Selamat Ulang Tahun, Sayang 💖</h1>
+      <p class="message" id="message">
+        Hari ini semesta lagi ngerayain orang paling keren yang pernah aku kenal. Makasih udah
+        hadir, bikin hari-hari aku lebih hangat, dan jadi alasan aku senyum tiap hari.
+      </p>
+
+      <div class="actions">
+        <button id="surpriseBtn">Buka Kejutan + Musik 🎵</button>
+        <p id="audioHint" class="audio-hint">Klik tombol buat mulai instrumental Happy Birthday.</p>
+      </div>
+
+      <section class="surprise hidden" id="surprise">
+        <h2>✨ Doa & Harapan</h2>
+        <ul>
+          <li>Semoga semua mimpimu satu-satu jadi nyata.</li>
+          <li>Semoga sehat, bahagia, dan dikelilingi orang baik.</li>
+          <li>Semoga kita bisa bikin lebih banyak kenangan indah bareng-bareng.</li>
+        </ul>
+      </section>
+    </main>
+
+    <canvas id="confetti"></canvas>
+    <script src="script.js"></script>
+  </body>
+</html>
